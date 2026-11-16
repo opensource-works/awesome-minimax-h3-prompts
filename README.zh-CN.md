@@ -28,7 +28,7 @@ MiniMax H3 于 2026 年 7 月 31 日发布——海螺 AI 客户端里叫 **Hail
 | 含完整提示词 | **2** |
 | X 上累计播放 | **2.4M** |
 | 覆盖模型 | **MiniMax H3**（16） |
-| 最近更新 | 2026-11-09 |
+| 最近更新 | 2026-11-16 |
 
 ## 目录
 
@@ -151,7 +151,7 @@ https://github.com/user-attachments/assets/6aedd45f-1c35-4137-9643-80b4e781f957
 
 https://github.com/user-attachments/assets/dbe0dded-de89-4d81-b0eb-f62757ae7b9e
 
-**视频署名 / 来源：** [Artificial Analysis](https://x.com/ArtificialAnlys) · [@ArtificialAnlys](https://x.com/ArtificialAnlys) · [X 原帖](https://x.com/ArtificialAnlys/status/2083042088338538594) · MiniMax H3 · 2026-07-31 · 225K 播放
+**视频署名 / 来源：** [Artificial Analysis](https://x.com/ArtificialAnlys) · [@ArtificialAnlys](https://x.com/ArtificialAnlys) · [X 原帖](https://x.com/ArtificialAnlys/status/2083042088338538594) · MiniMax H3 · 2026-07-31 · 225.1K 播放
 
 ### MiniMax H3 is on Leonardo
 
@@ -169,7 +169,7 @@ https://github.com/user-attachments/assets/e7384a43-71ac-455a-8657-7c39b61e5405
 
 https://github.com/user-attachments/assets/88c33649-47f3-4356-b27d-a4d3951476a8
 
-**视频署名 / 来源：** [ComfyUI](https://x.com/ComfyUI) · [@ComfyUI](https://x.com/ComfyUI) · [X 原帖](https://x.com/ComfyUI/status/2083071877891682784) · MiniMax H3 · 2026-07-31 · 45.8K 播放
+**视频署名 / 来源：** [ComfyUI](https://x.com/ComfyUI) · [@ComfyUI](https://x.com/ComfyUI) · [X 原帖](https://x.com/ComfyUI/status/2083071877891682784) · MiniMax H3 · 2026-07-31 · 45.9K 播放
 
 ### 海螺 MiniMax H3,Topview 全球首批接进去了,已经能玩。
 
