@@ -28,7 +28,7 @@ MiniMax H3 于 2026 年 7 月 31 日发布——海螺 AI 客户端里叫 **Hail
 | 含完整提示词 | **2** |
 | X 上累计播放 | **2.4M** |
 | 覆盖模型 | **MiniMax H3**（16） |
-| 最近更新 | 2026-11-30 |
+| 最近更新 | 2026-12-07 |
 
 ## 目录
 
@@ -151,7 +151,7 @@ https://github.com/user-attachments/assets/6aedd45f-1c35-4137-9643-80b4e781f957
 
 https://github.com/user-attachments/assets/dbe0dded-de89-4d81-b0eb-f62757ae7b9e
 
-**视频署名 / 来源：** [Artificial Analysis](https://x.com/ArtificialAnlys) · [@ArtificialAnlys](https://x.com/ArtificialAnlys) · [X 原帖](https://x.com/ArtificialAnlys/status/2083042088338538594) · MiniMax H3 · 2026-07-31 · 225.2K 播放
+**视频署名 / 来源：** [Artificial Analysis](https://x.com/ArtificialAnlys) · [@ArtificialAnlys](https://x.com/ArtificialAnlys) · [X 原帖](https://x.com/ArtificialAnlys/status/2083042088338538594) · MiniMax H3 · 2026-07-31 · 225.4K 播放
 
 ### MiniMax H3 is on Leonardo
 
@@ -163,7 +163,7 @@ https://github.com/user-attachments/assets/3fbe3470-6b4a-4abe-ab1e-e13d4f04c125
 
 https://github.com/user-attachments/assets/e7384a43-71ac-455a-8657-7c39b61e5405
 
-**视频署名 / 来源：** [青龍聖者](https://x.com/bdsqlsz) · [@bdsqlsz](https://x.com/bdsqlsz) · [X 原帖](https://x.com/bdsqlsz/status/2083023496842801456) · MiniMax H3 · 2026-07-31 · 63.9K 播放
+**视频署名 / 来源：** [青龍聖者](https://x.com/bdsqlsz) · [@bdsqlsz](https://x.com/bdsqlsz) · [X 原帖](https://x.com/bdsqlsz/status/2083023496842801456) · MiniMax H3 · 2026-07-31 · 64K 播放
 
 ### MiniMax H3 is now available in ComfyUI via Partner Nodes
 
